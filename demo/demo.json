@@ -1,0 +1,25 @@
+{
+  "width": 96,
+  "height": 30,
+  "env": [
+    "KUBECONFIG"
+  ],
+  "steps": [
+    [
+      "# This app keeps scaling up and down. Nobody is touching it.",
+      0.8
+    ],
+    [
+      "kubectl get deploy web -n shop --watch --request-timeout=20s",
+      2
+    ],
+    [
+      "# So who is?",
+      0.6
+    ],
+    [
+      "kube-tugofwar --context staging --for 40s",
+      9
+    ]
+  ]
+}
