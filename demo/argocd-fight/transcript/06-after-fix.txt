@@ -1,0 +1,7 @@
+Watching kind-tugofwar-demo, all namespaces, for 6m 0s. Ctrl-C stops early and shows the result.
+
+No fights in 6m 0s across 97 objects.
+NAME   SYNC STATUS   HEALTH STATUS
+shop   Synced        Healthy
+NAME   READY   UP-TO-DATE   AVAILABLE   AGE
+web    5/5     5            5           20m

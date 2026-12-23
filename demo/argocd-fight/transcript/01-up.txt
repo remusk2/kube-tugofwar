@@ -1,0 +1,8 @@
+namespace/argocd created
+Waiting for deployment "argocd-repo-server" rollout to finish: 0 of 1 updated replicas are available...
+deployment "argocd-repo-server" successfully rolled out
+partitioned roll out complete: 1 new pods have been updated...
+namespace/shop created
+horizontalpodautoscaler.autoscaling/web created
+appproject.argoproj.io/default created
+application.argoproj.io/shop created

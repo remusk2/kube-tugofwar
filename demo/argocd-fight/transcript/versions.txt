@@ -1,0 +1,5 @@
+Client Version: v1.34.1
+Kustomize Version: v5.7.1
+Server Version: v1.36.1
+Argo CD v3.6.7
+kube-tugofwar      0.1.0

@@ -1,0 +1,6 @@
+   15s  replicas set back to 2, next attempt in 5.867602281s
+   30s  replicas set back to 2, next attempt in 17.864813288s
+   48s  replicas set back to 2, next attempt in 53.857384613s
+  102s  replicas set back to 2, next attempt in 2m41.806692366s
+  264s  replicas set back to 2, next attempt in 4m59.613658583s
+  564s  replicas set back to 2, next attempt in 4m59.618381208s

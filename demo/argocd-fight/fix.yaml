@@ -1,0 +1,5 @@
+spec:
+  ignoreDifferences:
+  - {group: apps, kind: Deployment, jsonPointers: ["/spec/replicas"]}
+  syncPolicy:
+    syncOptions: [RespectIgnoreDifferences=true]

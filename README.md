@@ -61,6 +61,11 @@ each time, so there is no guessing from timestamps.
 Want an AI agent to look into the result without giving it your own cluster login? See
 [kube-guestpass](https://github.com/remusk2/kube-guestpass).
 
+## See a real fight
+
+[`demo/argocd-fight`](https://github.com/remusk2/kube-tugofwar/tree/main/demo/argocd-fight) starts one between Argo CD and an autoscaler on a new kind cluster, with the output of a full run in `transcript/`.
+Run `./up.sh` there, and `kind delete cluster --name tugofwar-demo` when you are done.
+
 ## Development
 
 ```bash

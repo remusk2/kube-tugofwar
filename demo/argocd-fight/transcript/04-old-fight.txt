@@ -1,0 +1,15 @@
+Watching kind-tugofwar-demo, all namespaces, for 6m 0s. Ctrl-C stops early and shows the result.
+12:30:01  change undone: deployment shop/web  spec.replicas
+
+0 fights in 6m 0s across 97 objects
+
+Undone once. This is a fight if it keeps happening: controllers often slow down when they retry.
+
+deployment shop/web  spec.replicas  changed 2 times in 6s
+  argocd-controller        sets 2
+  kube-controller-manager  sets 5  (autoscaler web)
+  Fix: take the field out of Git, or tell Argo CD to leave it alone:
+    ignoreDifferences:
+    - {group: "apps", kind: Deployment, jsonPointers: ["/spec/replicas"]}
+    syncPolicy: {syncOptions: [RespectIgnoreDifferences=true]}
+
